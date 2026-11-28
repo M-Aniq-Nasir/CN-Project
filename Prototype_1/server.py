@@ -4,7 +4,7 @@ import struct
 import threading
 import time
 
-SERVER_IP = "127.0.0.1"
+SERVER_IP = "192.168.10.40"  #change to recieving client ip address
 UDP_PORT = 9000
 TCP_PORTS = [9001, 9002, 9003]
 CHUNK_SIZE = 65536  # 64 KB
